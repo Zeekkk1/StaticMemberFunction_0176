@@ -13,4 +13,19 @@ public:
 
     void setID();
     void printAll();
-}
+
+    static void setNim(int pnim) {
+        nim = pnim;
+    };
+
+    static int getnim() {
+        return nim;
+    }
+
+    Mahasiswa(string pnama) :nama(pnama) {
+        setID();
+    };
+};
+
+int Mahasiswa::nim = 0;
+
